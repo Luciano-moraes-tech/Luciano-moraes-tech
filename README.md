@@ -1,6 +1,6 @@
 Hi there, I´m Luciano Moraes
 
-Logistics | Data Analytics | Power BI | Process Automation
+🚚 Logistics | 📊 Data Analytics | 📈 Power BI | ⚙️ Process Automation
 
 Welcome to my GitHub profile!
 
